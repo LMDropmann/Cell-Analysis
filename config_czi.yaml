@@ -22,7 +22,7 @@ rgb_channels:
 - 3
 save_color_composite: false
 save_multichannel_colored_pages: false
-save_ome_tiff_colors: true
+save_ome_tiff_colors: false
 save_per_channel: false
 save_rgb_preview: false
 save_stack_tiff: true
