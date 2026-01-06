@@ -11,11 +11,11 @@ channels:
 - 3
 dtype: uint16
 imagej_hyperstack: true
-input_root: /app/data/Input/TV3
-output_base: /app/data/Input/TV3_TIFF
+input_root: /app/data/Input/abc
+output_base: /app/data/Input/Glp1r_adult_aged_Tiff_uncut
 overwrite: true
 per_channel_normalize: true
-rgb_channels: 0,1,2,3
+rgb_channels: 0,1,2
 save_color_composite: false
 save_colored_pages: false
 save_ome_colors: false
