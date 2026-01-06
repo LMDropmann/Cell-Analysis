@@ -26,7 +26,7 @@ cellpose:
   channel: 0
   diameter: 12
   flow_threshold: 0.4
-  model_name: cpsam
+  model_name: cyto3
   niter: 1000
   resize_max: 2048
   save_masks: false
@@ -61,14 +61,14 @@ overlays:
   overlay_mode: contours
 paths:
   input_neg: /app/data/Input/Glp1r_adult_aged_Tiff_uncut/Input_neg
-  input_pos: /app/data/Input/Glp1r_adult_aged_Tiff_uncut/Input_pos
-  output_root: /app/results/final/Glp1r
+  input_pos: /app/data/Input/Test/adult/ARC
+  output_root: /app/data/Input/Test2/adult/ARC
 preprocessing:
   clahe: true
   clahe_clip_limit: 0.03
   contrast_stretch: false
   tophat: false
-  tophat_radius: 15
+  tophat_radius: 4
 processing:
   clahe: false
   clahe_clip_limit: 0.03

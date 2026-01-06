@@ -29,8 +29,8 @@ combos_enabled:
 - 2
 - 3
 dataset_name: ''
-input_dir: /app/results/final/Glp1r
-output_dir: /app/results/final/Glp1r/Coex
+input_dir: /app/data/Input/Test2
+output_dir: /app/Input/Test3
 overlap_threshold: 30
 overlay_formats:
 - png
@@ -53,10 +53,6 @@ save_figure: true
 selected_combos:
 - - 0
   - 1
-- - 0
-  - 2
-- - 1
-  - 2
 - - 0
   - 1
   - 2

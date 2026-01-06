@@ -1,0 +1,11 @@
+{
+  "started_at": "2026-01-06T11:03:47.814277",
+  "advanced_mode": false,
+  "testing": {
+    "enabled": false,
+    "samples_per_channel": 1,
+    "mode": "simple"
+  },
+  "sweep_levels": [],
+  "base_output": "/app/data/Input/Test2/adult/ARC"
+}

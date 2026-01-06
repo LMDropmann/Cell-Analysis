@@ -13,9 +13,10 @@ WORKDIR /app
 
 # System deps for opencv, imagecodecs, skimage
 RUN apt-get update && apt-get install -y --no-install-recommends \
-    build-essential gcc git curl ca-certificates \
+    build-essential gcc git curl ca-certificates cmake \
     libglib2.0-0 libgl1 libsm6 libxext6 libxrender1 \
     libjpeg-turbo8 libtiff5 libopenjp2-7 zlib1g \
+    libaec-dev libaec0 \
     && rm -rf /var/lib/apt/lists/*
 
 COPY requirements.txt /app/requirements.txt
@@ -55,9 +56,10 @@ WORKDIR /app
 
 # Install system deps required for image processing libraries
 RUN apt-get update && DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends \
-    build-essential gcc git curl ca-certificates \
+    build-essential gcc git curl ca-certificates cmake \
     libglib2.0-0 libgl1 libsm6 libxext6 libxrender1 \
     libjpeg-turbo8 libtiff5 libopenjp2-7 zlib1g \
+    libaec-dev libaec0 \
     && rm -rf /var/lib/apt/lists/*
 
 # Copy requirements and install Python dependencies (PyTorch is already present in base image)
@@ -97,9 +99,10 @@ WORKDIR /app
 
 # System deps for opencv, imagecodecs, skimage (ARM64 compatible)
 RUN apt-get update && apt-get install -y --no-install-recommends \
-    build-essential gcc git curl ca-certificates \
+    build-essential gcc git curl ca-certificates cmake \
     libglib2.0-0 libgl1 libsm6 libxext6 libxrender1 \
     libjpeg62-turbo libtiff6 libopenjp2-7 zlib1g \
+    libaec-dev libaec0 \
     && rm -rf /var/lib/apt/lists/*
 
 COPY requirements.txt /app/requirements.txt

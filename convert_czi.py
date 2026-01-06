@@ -98,8 +98,14 @@ class CziConfig:
             raise ValueError(f"Unsupported dtype: {self.dtype}")
         self.channels = [int(c) for c in self.channels if isinstance(c, (int, np.integer)) or str(c).isdigit()]
         self.rgb_channels = [int(c) for c in self.rgb_channels if isinstance(c, (int, np.integer)) or str(c).isdigit()]
-        if self.target_size is not None:
-            self.target_size = int(self.target_size)
+        # Handle target_size: convert empty string to None, and convert valid values to int
+        if self.target_size:
+            try:
+                self.target_size = int(self.target_size)
+            except (ValueError, TypeError):
+                self.target_size = None
+        else:
+            self.target_size = None
         # normalize layout string
         self.stack_layout = (self.stack_layout or "CYX").upper()
         if self.stack_layout not in {"YXC","CYX"}:

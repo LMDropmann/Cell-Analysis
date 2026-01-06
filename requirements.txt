@@ -9,7 +9,7 @@ matplotlib==3.9.0
 aicspylibczi
 Flask==3.0.3
 czifile==2019.7.2
-imagecodecs==2024.1.1
+imagecodecs>=2024.8.0
 opencv-python==4.10.0.84
 scipy==1.13.1
 tifffile>=2024.8.30

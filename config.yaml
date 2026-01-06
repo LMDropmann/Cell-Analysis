@@ -5,20 +5,20 @@ batch_size: 8
 cellprob_threshold: 0
 channel_labels:
 - index: 0
-  name: Glp1r
+  name: abc
 - index: 1
-  name: Pomc
+  name: ''
 - index: 2
-  name: Gal
+  name: ''
 - index: 3
-  name: Channel 3
+  name: ''
 channel_levels:
 - index: 0
   level: 5
 - index: 1
-  level: 2
+  level: 5
 - index: 2
-  level: 3
+  level: 5
 - index: 3
   level: 5
 channels:
@@ -58,7 +58,7 @@ cpsam:
     clahe_clip_limit: 0.03
     contrast_stretch: false
     tophat: false
-    tophat_radius: 15
+    tophat_radius: 4
   processing: {}
   save_masks: false
   split_regions: false
@@ -67,28 +67,26 @@ cpsam:
 cur_mag: 10
 det_channel_selection:
 - 0
-- 1
-- 2
 det_script_path: ''
 flow_threshold: 0.4
 image_aware_scaling: true
-input_tiffs_dir: /app/data/Input/Glp1r_adult_aged_Tiff_uncut
+input_tiffs_dir: /app/data/Input/Test/adult/ARC
 microscope:
   current_magnification: 10
   reference_magnification: 10
-model_type: cpsam
-output_results_dir: /app/results/final/Glp1r
+model_type: cyto3
+output_results_dir: /app/data/Input/Test2/adult/ARC
 ref_mag: 10
 resize_max: 2048
 save_overlay: false
 testing:
   enabled: false
-  mode: disabled
-  samples_per_channel: 0
+  mode: simple
+  samples_per_channel: 1
   seed: null
   specific_image_neg: null
   specific_image_pos: null
 tophat: false
-tophat_radius: 15
+tophat_radius: 4
 use_gpu: true
 verbose: false

@@ -1,0 +1,20 @@
+{
+  "input_root": "/app/data/Input/RNAscope_GAL-GLP1R-POMC_170125_Duplicate?",
+  "output_base": "/app/data/Input/Test",
+  "channels": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "target_size": 1024,
+  "per_channel_normalize": true,
+  "dtype": "uint16",
+  "overwrite": false,
+  "save_per_channel": false,
+  "save_stack_tiff": true,
+  "save_rgb_preview": false,
+  "save_color_composite": false,
+  "n_conditions": 4,
+  "n_total_files": 209
+}
